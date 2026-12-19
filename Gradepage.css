@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7fd;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #172b55;
+}
+
+.result-container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #dce8fa;
+    box-shadow: 0 5px 20px rgba(50, 90, 150, 0.08);
+}
+
+.result-container h1 {
+    color: #183b78;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+#student-message {
+    color: #637895;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Score */
+
+.score-box {
+    background: #eaf2ff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+}
+
+.score-box h2 {
+    color: #2857a0;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.score-box p {
+    color: #50688c;
+    font-size: 17px;
+}
+
+/* Result Details */
+
+.result-details {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.result-details p {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+    border-bottom: 1px solid #e5edf7;
+    color: #405675;
+    font-size: 16px;
+}
+
+.result-details span {
+    font-weight: bold;
+    color: #1d3765;
+}
+
+.result-container h3 {
+    color: #319b77;
+    margin-top: 25px;
+    font-size: 23px;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    .result-container {
+        padding: 25px 18px;
+    }
+
+    .result-container h1 {
+        font-size: 25px;
+    }
+
+    .score-box h2 {
+        font-size: 40px;
+    }
+
+    .result-details p {
+        font-size: 14px;
+    }
+}
